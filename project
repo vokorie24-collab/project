@@ -1,0 +1,67 @@
+
+import java.util.Scanner;
+
+public class ChatHelp {
+
+    public static void main(String[] args) {
+
+        Scanner input = new Scanner(System.in);
+
+        String message;
+
+        System.out.println("======================================");
+        System.out.println(" BOWIE STATE UNIVERSITY");
+        System.out.println(" COMPUTER SCIENCE HELP CHATBOT");
+        System.out.println("======================================");
+
+        System.out.println("Hello! Welcome to the Computer Science Help Center.");
+        System.out.println("How can I help you today?");
+        System.out.println("Type 'bye' to end the conversation.\n");
+
+        while (true) {
+
+            System.out.print("You: ");
+            message = input.nextLine().toLowerCase();
+
+            if (message.contains("hello") || message.contains("hi")) {
+                System.out.println("Bot: Hello! How can I help you today?");
+
+            } else if (message.contains("java")) {
+                System.out.println("Bot: Practice Java variables, loops, methods, and arrays. Go review Course modules for help");
+
+            } else if (message.contains("programming") || message.contains("code")) {
+                System.out.println("Bot: Start by understanding the problem , testing your code, Ask your professor for help and review your course notes");
+
+            } else if (message.contains("error") || message.contains("debug")) {
+                System.out.println("Bot: Check your spelling, capitalization, and semicolons and review vs code error message");
+
+            } else if (message.contains("assignment") || message.contains("lab")) {
+                System.out.println("Bot: Reread module lab, check over your work, ask a professor for help if needed");
+
+            } else if (message.contains("tutoring") || message.contains("tutor")) {
+                System.out.println("Bot: Contact your instructor or academic support for tutoring information or visit Bowie State Tutoring website to schedule an appointment");
+
+            } else if (message.contains("advisor")) {
+                System.out.println("Bot: Contact your academic advisor for help with your courses or visit Thurgood Marshall Library - Lower-level, Suite 082 for assistance ");
+
+            } else if (message.contains("wifi") || message.contains("internet")) {
+                System.out.println("Bot: Contact Bowie State IT support for internet problems.");
+
+            } else if (message.contains("thank")) {
+                System.out.println("Bot: You're welcome! Good luck with your studies!");
+
+            } else if (message.contains("bye")) {
+                System.out.println("Bot: Goodbye! Have a great day at Bowie State University!");
+                break;
+
+            } else {
+                System.out.println("Bot: Sorry, I don't understand that question.");
+                System.out.println("Try asking about Java, programming, assignments, or tutoring.");
+            }
+
+            System.out.println();
+        }
+
+        input.close();
+    }
+}
